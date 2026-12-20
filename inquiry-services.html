@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inquiry Services Page | Unified Security</title>
+  <meta name="description" content="Explore our commercial security guards, flex pool dispatch, and 24/7 emergency fire watch services across Greater Los Angeles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="site-logo" aria-label="Unified Security - Homepage">
+        <img src="assets/images/logo.svg" alt="Unified Security" width="144" height="28">
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a href="index.html" class="site-nav__link">Home</a></li>
+          <li><a href="inquiry-services.html" class="site-nav__link" aria-current="page">Inquiry Services Page</a></li>
+          <li><a href="about.html" class="site-nav__link">About</a></li>
+          <li><a href="services.html" class="site-nav__link">Services</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle__bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav id="mobile-nav" class="mobile-nav" data-mobile-nav aria-label="Mobile navigation" aria-hidden="true">
+    <ul class="mobile-nav__list">
+      <li><a href="index.html" class="mobile-nav__link">Home</a></li>
+      <li><a href="inquiry-services.html" class="mobile-nav__link" aria-current="page">Inquiry Services Page</a></li>
+      <li><a href="about.html" class="mobile-nav__link">About</a></li>
+      <li><a href="services.html" class="mobile-nav__link">Services</a></li>
+    </ul>
+    <div class="mobile-nav__meta">
+      <strong>24/7 Regional Command</strong>
+      <span>Greater Los Angeles, CA</span>
+      <a href="tel:2135550199">(213) 555-0199</a>
+      <a href="mailto:dispatch@unifiedsecurityla.com">dispatch@unifiedsecurityla.com</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="inquiry-section" aria-labelledby="inquiry-heading">
+      <div class="container">
+        <header class="inquiry__header">
+          <h1 id="inquiry-heading" class="inquiry__title">Our Services</h1>
+          <h2 class="inquiry__subtitle">Explore our services and get in touch</h2>
+        </header>
+
+        <div class="inquiry-grid">
+          <article class="service-catalog-card reveal">
+            <div class="service-catalog-card__media">
+              <img
+                src="assets/images/inquiry-commercial-guards.jpg"
+                alt="Commercial Security Guards on duty outside a corporate facility"
+                width="1024"
+                height="768"
+                fetchpriority="high"
+              >
+            </div>
+            <h2 class="service-catalog-card__heading">Commercial Security Guards</h2>
+            <p id="service-desc-1" class="service-catalog-card__desc">Professional uniformed security officers provide on-site protection for commercial properties, construction sites, offices, retail locations, and other facilities. Services may include access control, patrols, incident response, visitor monitoring, and detailed proof-of-service reporting with automated GPS photo logs. Request a site-specific security plan and staffing estimate.</p>
+            <button type="button" class="service-catalog-card__toggle" data-expand-toggle aria-expanded="false" aria-controls="service-desc-1">Show more</button>
+            <a href="index.html#request-quote" class="btn btn--primary service-catalog-card__action">Request Quote</a>
+          </article>
+
+          <article class="service-catalog-card reveal">
+            <div class="service-catalog-card__media">
+              <img
+                src="assets/images/inquiry-flex-pool.jpg"
+                alt="Flex Pool Dispatch center monitoring security cameras and guard schedules"
+                width="1024"
+                height="768"
+                fetchpriority="high"
+              >
+            </div>
+            <h2 class="service-catalog-card__heading">Flex Pool Dispatch</h2>
+            <p id="service-desc-2" class="service-catalog-card__desc">Rapid-response security staffing helps businesses cover call-outs, schedule changes, special events, and unexpected staffing gaps. A flexible pool of trained officers can be dispatched based on location, shift requirements, and site-specific procedures. Each assignment can include GPS-verified attendance, photo logs, and proof-of-service documentation.</p>
+            <button type="button" class="service-catalog-card__toggle" data-expand-toggle aria-expanded="false" aria-controls="service-desc-2">Show more</button>
+            <a href="index.html#request-quote" class="btn btn--primary service-catalog-card__action">Request Quote</a>
+          </article>
+
+          <article class="service-catalog-card reveal">
+            <div class="service-catalog-card__media">
+              <img
+                src="assets/images/inquiry-fire-watch.jpg"
+                alt="Emergency Fire Watch officer conducting night safety inspection"
+                width="1024"
+                height="768"
+                fetchpriority="high"
+              >
+            </div>
+            <h2 class="service-catalog-card__heading">Emergency Fire Watch</h2>
+            <p id="service-desc-3" class="service-catalog-card__desc">24/7 fire watch personnel monitor commercial, industrial, and construction sites when fire protection systems are impaired, under maintenance, or required by local authorities. Officers conduct scheduled patrols, identify hazards, maintain detailed logs, and support Fire Marshal compliance requirements. Contact the team to arrange immediate coverage and receive a site-specific quote.</p>
+            <button type="button" class="service-catalog-card__toggle" data-expand-toggle aria-expanded="false" aria-controls="service-desc-3">Show more</button>
+            <a href="index.html#request-quote" class="btn btn--primary service-catalog-card__action">Request Quote</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <a href="index.html" class="site-footer__monogram" aria-label="Unified Security Home">UNS</a>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer navigation">
+        <a href="index.html" class="site-footer__link">Home</a>
+        <a href="inquiry-services.html" class="site-footer__link" aria-current="page">Inquiry Services Page</a>
+        <a href="about.html" class="site-footer__link">About</a>
+        <a href="services.html" class="site-footer__link">Services</a>
+      </nav>
+      <div class="site-footer__legal">
+        <p class="site-footer__copy">&copy; 2025 Unified Security.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
+
